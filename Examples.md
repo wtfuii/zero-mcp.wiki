@@ -1,13 +1,6 @@
 Anonymized transcript of chat sessions querying a Finanzen.net ZERO brokerage
 account through the ZERO MCP server.
 
-**Contents**
-
-1. [Watchlist](#1-watchlist)
-2. [Buying power](#2-buying-power)
-3. [Current positions](#3-current-positions)
-4. [Order placement — buying a Helios Towers share](#4-order-placement--buying-a-helios-towers-share)
-
 ---
 
 ## 1. Watchlist
